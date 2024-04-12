@@ -1,4 +1,12 @@
-A `C` program is mostly made of blocks of code called "functions". Very similarly to how we defined a program before, these blocks, or "functions", are a way to group together lines of codes used towards a specific goal. Like a program, functions can have inputs, an output, and may perform side effects. It's not far from reality to understand a function as a small program in itself.
+## Structure of a `C` program
+
+  A `C` program is made of several elements, but the most common of these elements are blocks of code called "functions". These blocks, or "functions", allow programmers to group some related lines of code together under a name, and to trigger the execution of these lines of code from the name of the function.
+
+> [!TIP]
+> - The name "function" comes from the mathematical concept of the same name, and not from the word "functionality".
+> - You don't need to be familiar with that concept to understand functions in programming. It's just a name.
+
+Like a program, functions can have inputs, an output, and may perform side effects. It's not far from reality to understand a function as being a small program in itself:
 
 ```mermaid
 block-beta
@@ -24,7 +32,7 @@ block-beta
 
   input{{"input value(s)"}}:1
   inputArrow<["&nbsp;&nbsp;&nbsp;&nbsp;"]>(right):1
-  function:5
+  function["<br/>function<br/><br/>"]:5
   outputArrow<["&nbsp;&nbsp;&nbsp;&nbsp;"]>(right):1
   output{{"output value"}}:1
 
@@ -47,12 +55,19 @@ block-beta
   end
   space:2
 ```
-We will come back to functions later in great details. For now, let's forget about them except for a very special one: the `main` function. This particular block of code is the only element that is mandatory when writing a `C` program: it is called the "entry point" of the program.
 
-> ℹ️ The entry point of a program is the code executed first when the program starts.
+## The entry point
 
+  Every program has to start its execution from somewhere, and that somewhere is called the "entry point" of the program. In `C`, the entry point is a specific function called `main`. The name `main` is mandatory and serves as a landmark for your operating system to find the entry point of your program when you run it.
 
-Let's discover our very first `C` program that consists only in a simple `main` function:
+> [!IMPORTANT]
+> - The place in your code where the execution starts is called the "entry point".
+> - In `C`, the entry point is the function called `main`.
+> - There must be a function called `main` in your program.
+
+## Your first `C` program
+
+  Enough with the introduction. Now you want to read some `C` code, and we will have plenty of time to come back to learn about functions later. For now, let's keep things simple and focus on programs consisting only of a `main` function. Here is our first one:
 ```C
 int  main() {
   return 0;
