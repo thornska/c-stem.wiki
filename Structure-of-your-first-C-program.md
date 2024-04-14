@@ -1,4 +1,4 @@
-## Structure of a `C` program
+## Introduction
 
   Real world `C` programs can be quite complex. However, that complexity lies mostly in what the program is actually achieving, whereas the language itself is not that complex once you understand its basic syntax and rules. It's just assembling simple elements into increasingly complex agregates until the target problem is solved.
 
