@@ -1,10 +1,13 @@
 ## Structure of a `C` program
 
-  A `C` program is made of several elements, but the most common of these elements are blocks of code called "functions". These blocks, or "functions", allow programmers to group some related lines of code together under a name, and to trigger the execution of these lines of code from the name of the function.
+  Real world `C` programs can be quite complex. However, that complexity lies mostly in what the program is actually achieving, whereas the language itself is not that complex once you understand its basic syntax and rules. It's just assembling simple elements into increasingly complex agregates until the target problem is solved.
+
+A `C` program is made of several syntactic constructs, and the most common of these elements are blocks of code called "functions". These "functions", allow programmers to group some related lines of code together under a name, and to trigger their execution from that name, a bit like a shortcut.
 
 > [!TIP]
-> - The name "function" comes from the mathematical concept of the same name, and not from the word "functionality".
-> - You don't need to be familiar with that concept to understand functions in programming. It's just a name.
+> - The name "function" comes from the mathematical concept of the same name.
+> - You don't need to be familiar with that mathematical concept to understand functions in programming.
+> - As a beginner, it's fine to think of functions as "functionalities" if that helps you remember or understand the name.
 
 Like a program, functions can have inputs, an output, and may perform side effects. It's not far from reality to understand a function as being a small program in itself:
 
@@ -58,7 +61,7 @@ block-beta
 
 ## The entry point
 
-  Every program has to start its execution from somewhere, and that somewhere is called the "entry point" of the program. In `C`, the entry point is a specific function called `main`. The name `main` is mandatory and serves as a landmark for your operating system to find the entry point of your program when you run it.
+  Every program starts its execution from somewhere, and that somewhere is called the "entry point" of the program. In `C`, the entry point is a specific function called `main`. The name `main` is mandatory and serves as a landmark for your operating system to find the entry point of your program when you run it.
 
 > [!IMPORTANT]
 > - The place in your code where the execution starts is called the "entry point".
@@ -67,13 +70,13 @@ block-beta
 
 ## Your first `C` program
 
-  Enough with the introduction. Now you want to read some `C` code, and we will have plenty of time to come back to learn about functions later. For now, let's keep things simple and focus on programs consisting only of a `main` function. Here is our first one:
+  Enough with the introduction. Now you want to read some `C` code, and we will have plenty of time to learn about functions later. For now, let's keep things simple and focus on programs consisting only of a `main` function. Here is our first one:
 ```C
 int  main() {
   return 0;
 }
 ```
-These 3 lines of `C` are actually what's called a "function definition", and more specificaly the definition of the function `main`.
+These 3 lines of `C` are actually what's called a "function definition", and more specificaly the definition of the `main` function of a program.
 
 >[!IMPORTANT]
 > - The code `int main()` is called the "signature" of the function.
@@ -82,8 +85,8 @@ These 3 lines of `C` are actually what's called a "function definition", and mor
 
 ### The signature of the `main` function
 
-The signature of the main function features 3 elements in a specific order:
-- `int`: `int` stands for "integer". It means that the output value of the `main` function is an integer. Integers are the ordinary "whole" numbers you are familiar with, like 0, 1, 2, 3, etc.
+The signature of the `main` function features 3 elements in a specific order:
+- `int` stands for "integer". It means that the output value of the `main` function is an integer. Integers are the ordinary "whole" numbers you are familiar with, like 0, 1, 2, 3, etc.
 - `main` is the name of the function.
 - `()` is actually an empty pair of braces `(` and `)`. When a function has inputs, these inputs are listed between these braces. This specific example of a `main` function does not have any input.
 
