@@ -85,14 +85,17 @@ These 3 lines of `C` are actually what's called a "function definition", and mor
 
 ### The signature of the `main` function
 
-The signature of the `main` function features 3 elements in a specific order:
-- `int` stands for "integer". It means that the output value of the `main` function is an integer. Integers are the ordinary "whole" numbers you are familiar with, like 0, 1, 2, 3, etc.
+The signature of the `main` function features 3 elements written in a specific order:
+- `int` stands for "integer". It is a keyword of `C` and it means that the output value of the `main` function is an integer. Integers are the ordinary "whole" numbers you are familiar with, like 0, 1, 2, 3, etc.
 - `main` is the name of the function.
 - `()` is actually an empty pair of braces `(` and `)`. When a function has inputs, these inputs are listed between these braces. This specific example of a `main` function does not have any input.
 
+> [!TIP]
+> A keyword is a reserved word that has a special meaning to the language. Keywords cannot be used for anything else than their intended use.
+
 ### The body of the `main` function
-The body of the `main` function is a block of code enclosed between the curly braces `{` and `}`.
+The body of the `main` function is the block of code enclosed between the curly braces `{` and `}`.
 In this example, the body is made of a single line: the "statement" `return 0;`
 - `return` is another keyword of the language used to finish the execution of a function. For now, you can understand it as "returning" the result of the calculation to whatever code triggered the execution of the `main` function. Since the `main` function is where the program starts, returning from this function actually makes the program end.
-- `0` is just the regular integer number 0. Placed next to `return`, it means that the function will actually return the value `0` as its output, which becomes the actual output of the program.
-- `;` is a semicolon. Semicolons are use to indicate the end of a statement. As a beginner, it can be confusing as to when to add a ";" at the end of a line or not. Let's not think to much about it for now.
+- `0` is just the regular integer number 0. Placed next to `return`, it means that the function will actually return the value `0` as its output, which naturaly becomes the output value of the program.
+- `;` is a semicolon and is used to signal the end of the statement.
