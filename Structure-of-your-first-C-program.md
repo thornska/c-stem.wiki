@@ -1,15 +1,15 @@
 ## Introduction
 
-  Real world `C` programs can be quite complex. However, that complexity lies mostly in what the program is actually achieving, whereas the language itself is not that complex once you understand its basic syntax and rules. It's just assembling simple elements into increasingly complex agregates until the target problem is solved.
+  Real world `C` programs can be quite complex and span across many files. However, that complexity lies in the scale and in what the program is actually achieving. The language itself is not that complex, and once you understand its basic syntax and rules, programming becomes assembling simple elements into increasingly complex agregates until the target problem is solved.
 
-A `C` program is made of several syntactic constructs, and the most common of these elements are blocks of code called "functions". These "functions", allow programmers to group some related lines of code together under a name, and to trigger their execution from that name, a bit like a shortcut.
+A `C` program is made of several syntactic constructs, and the most common ones are blocks of code called "functions". These "functions" allow programmers to group some related lines of code together under a name, and to trigger their execution from that name, a bit like a shortcut.
 
 > [!TIP]
 > - The name "function" comes from the mathematical concept of the same name.
 > - You don't need to be familiar with that mathematical concept to understand functions in programming.
 > - As a beginner, it's fine to think of functions as "functionalities" if that helps you remember or understand the name.
 
-Like a program, functions can have inputs, an output, and may perform side effects. It's not far from reality to understand a function as being a small program in itself:
+Functions can have inputs, an output, and may perform side effects. It's not far from reality to understand a function as being a small program in itself:
 
 ```mermaid
 block-beta
@@ -63,10 +63,29 @@ block-beta
 
   Every program starts its execution from somewhere, and that somewhere is called the "entry point" of the program. In `C`, the entry point is a specific function called `main`. The name `main` is mandatory and serves as a landmark for your operating system to find the entry point of your program when you run it.
 
+  Once the execution of the `main` function is completed, the program will end successfully. There are other ways to stop a program, but they usually result from an error during the execution.
+
 > [!IMPORTANT]
 > - The place in your code where the execution starts is called the "entry point".
 > - In `C`, the entry point is the function called `main`.
 > - There must be a function called `main` in your program.
+> - Once the code of the `main` function is executed, the program ends successfully.
+
+## Command-line arguments and exit status
+
+The `main` function serves another important role besides being the entry point: it is also the interface between the shell that triggered the execution of the program and the program itself. It will receive the inputs of the program (if any) from the shell, and send back the result output once completed.
+
+> [!IMPORTANT]
+> - The proper name of the inputs from the shell to a program are called "__command-line arguments__". Even when a program is run from a graphical interface and not from a shell, the name still applies.
+> - The proper name of the output from the program back to the shell is called "__exit status__".
+
+Here is an example of running a program with 3 command-line arguments from a shell, and displaying the exit status:
+```shell
+$> ./program arg1 arg2 arg3
+$> echo $?
+0
+$>
+```
 
 ## Your first `C` program
 
