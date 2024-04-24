@@ -1,8 +1,17 @@
-## Introduction
+## The recipe for programming
 
-  Real world `C` programs can be quite complex and span across many files. However, that complexity lies in the scale and in what the program is actually achieving. The language itself is not that complex, and once you understand its basic syntax and rules, programming becomes assembling simple elements into increasingly complex agregates until the target problem is solved.
+  Real world programs can be quite complex and span across many files. However, that complexity lies mostly in the scale of the program and in what it is actually achieving. Programming languages themselves are often not that complex, and once their basic syntax and rules are understood, programming becomes assembling simple elements into increasingly complex agregates until the target problem is solved.
 
-A `C` program is made of several syntactic constructs, and the most common ones are blocks of code called "functions". These "functions" allow programmers to group some related lines of code together under a name, and to trigger their execution from that name, a bit like a shortcut.
+  In `C`, the most common of these simple elements is called a "statement". A statement is the name given to an action to be carried out by the computer in a program. Statements are arranged in a sequence that the computer will execute in the order of that sequence. At this point, it can be helpful to compare a sequence of statements to a cooking recipe:
+
+| Programming                           | Cooking                       |
+----------------------------------------|-------------------------------|
+| Store 10 in memory                    | Break 3 eggs in a bowl        |
+| Add 1                                 | Add a pinch a salt            |
+| While memory is greater than 0, sub 1 | Stir until the eggs are foamy |
+
+
+are blocks of code called "functions". Functions are used to group some related lines of code together under a name, very much like the recipe of a cake . It then becomes possible to trigger the execution of these lines of codes from the name of the function, a bit like a shortcut.
 
 > [!TIP]
 > - The name "function" comes from the mathematical concept of the same name.
